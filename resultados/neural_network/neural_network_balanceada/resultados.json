@@ -1,0 +1,67 @@
+{
+  "algoritmo": "Rede Neural (MLP)",
+  "arquitetura": {
+    "input_size": 3,
+    "hidden_size": 30,
+    "output_size": 4,
+    "hidden_activation": "relu",
+    "output_activation": "softmax"
+  },
+  "parametros": {
+    "learning_rate": 0.1,
+    "epochs": 300,
+    "test_size": 0.18,
+    "random_state": 42
+  },
+  "normalization": {
+    "qPA": {
+      "min": -8.732919,
+      "max": 8.733333
+    },
+    "pulso": {
+      "min": 0.046213,
+      "max": 199.954625
+    },
+    "respiracao": {
+      "min": 0.007174,
+      "max": 21.959598
+    }
+  },
+  "resultados": {
+    "acuracia_treino": 0.5666666666666667,
+    "acuracia_teste": 0.6148148148148148,
+    "loss_final": 0.9094062993875649,
+    "loss_inicial": 1.4345734919153033,
+    "importancia_features": {
+      "qPA": 0.3220263167080434,
+      "pulso": 0.3366231387291939,
+      "respiracao": 0.3413505445627627
+    },
+    "matriz_confusao": [
+      [
+        1,
+        43,
+        0,
+        0
+      ],
+      [
+        0,
+        135,
+        13,
+        0
+      ],
+      [
+        0,
+        42,
+        30,
+        0
+      ],
+      [
+        0,
+        1,
+        5,
+        0
+      ]
+    ]
+  }
+}

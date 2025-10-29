@@ -1,0 +1,15 @@
+{
+    "modelo": "Neural Network",
+    "arquitetura": "3-20-4",
+    "activation": "sigmoid",
+    "learning_rate": 0.5,
+    "epochs": 200,
+    "acuracia_treino": 0.56,
+    "acuracia_teste": 0.6066666666666667,
+    "loss_final": 0.956671354378105,
+    "importancia_atributos": {
+        "respiracao": 0.3653763896372504,
+        "qPA": 0.35704900287796265,
+        "pulso": 0.27757460748478685
+    }
+}

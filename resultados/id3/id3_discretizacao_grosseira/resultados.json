@@ -1,0 +1,47 @@
+{
+  "algoritmo": "ID3",
+  "parametros": {
+    "max_profundidade": 5,
+    "min_exemplos_divisao": 5,
+    "bins_qpa": 3,
+    "bins_pulso": 3,
+    "bins_respiracao": 3,
+    "test_size": 0.2,
+    "random_state": 42
+  },
+  "resultados": {
+    "acuracia_treino": 0.6491666666666667,
+    "acuracia_teste": 0.7133333333333334,
+    "atributos_usados": [
+      "qPA",
+      "pulso",
+      "respiracao"
+    ],
+    "matriz_confusao": [
+      [
+        18,
+        27,
+        1,
+        0
+      ],
+      [
+        5,
+        151,
+        15,
+        0
+      ],
+      [
+        0,
+        32,
+        45,
+        0
+      ],
+      [
+        0,
+        0,
+        6,
+        0
+      ]
+    ]
+  }
+}

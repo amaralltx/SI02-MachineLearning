@@ -1,0 +1,50 @@
+{
+  "algoritmo": "Random Forest (Dark Forest)",
+  "parametros": {
+    "n_arvores": 50,
+    "max_profundidade": 5,
+    "min_exemplos_divisao": 5,
+    "max_features": "sqrt(n_features)",
+    "bootstrap": true,
+    "bins_qpa": 6,
+    "bins_pulso": 5,
+    "bins_respiracao": 5,
+    "test_size": 0.2,
+    "random_state": 42
+  },
+  "resultados": {
+    "acuracia_treino": 0.8283333333333334,
+    "acuracia_teste": 0.8,
+    "importancia_features": {
+      "pulso": 0.3333333333333333,
+      "qPA": 0.3333333333333333,
+      "respiracao": 0.3333333333333333
+    },
+    "matriz_confusao": [
+      [
+        30,
+        16,
+        0,
+        0
+      ],
+      [
+        5,
+        158,
+        8,
+        0
+      ],
+      [
+        0,
+        23,
+        49,
+        5
+      ],
+      [
+        0,
+        0,
+        3,
+        3
+      ]
+    ]
+  }
+}
